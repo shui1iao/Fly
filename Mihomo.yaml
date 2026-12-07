@@ -139,14 +139,14 @@ rules:
   - DOMAIN-KEYWORD,longemby,DIRECT
   - DOMAIN,dragonli.misaka.be,DIRECT
   - DOMAIN,lite.cn2gias.uk,Emby
-  - RULE-SET,Speedtest,Proxy
-  - RULE-SET,PayPal,AI
-  - RULE-SET,AI,AI
-  - RULE-SET,Google,AI
-  - RULE-SET,Telegram,Final
-  - RULE-SET,AppleCN,DIRECT
-  - RULE-SET,Proxy,Final
-  - RULE-SET,China,DIRECT 
-  - RULE-SET,LAN,DIRECT 
-  - GEOIP,CN,DIRECT
+  - RULE-SET,Speedtest,Proxy,no-resolve
+  - RULE-SET,PayPal,AI,no-resolve
+  - RULE-SET,AI,AI,no-resolve
+  - RULE-SET,Google,AI,no-resolve
+  - RULE-SET,Telegram,Final,no-resolve
+  - RULE-SET,AppleCN,DIRECT,no-resolve
+  - RULE-SET,Proxy,Final,no-resolve
+  - RULE-SET,China,DIRECT,no-resolve
+  - RULE-SET,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT,no-resolve
   - MATCH,Final
