@@ -94,6 +94,14 @@ rule-providers:
     path: ./rules/Shuijiao/Telegram.yaml
     url: https://raw.githubusercontent.com/shui1iao/Shuijiao-Rules/main/Mihomo/Telegram.yaml
 
+  Emby:
+    behavior: classical
+    type: http
+    format: yaml
+    interval: 86400
+    path: ./rules/Shuijiao/Emby.yaml
+    url: https://raw.githubusercontent.com/shui1iao/Shuijiao-Rules/main/Mihomo/Emby.yaml
+
   AppleCN:
     behavior: classical
     type: http
@@ -135,14 +143,11 @@ rule-providers:
     url: https://raw.githubusercontent.com/shui1iao/Shuijiao-Rules/main/Mihomo/LAN.yaml
   
 rules:
-  - DOMAIN,cola.11451453.xyz,DIRECT
-  - DOMAIN-KEYWORD,longemby,DIRECT
-  - DOMAIN,dragonli.misaka.be,DIRECT
-  - DOMAIN,lite.cn2gias.uk,Emby
   - RULE-SET,Speedtest,Proxy,no-resolve
   - RULE-SET,PayPal,AI,no-resolve
   - RULE-SET,AI,AI,no-resolve
   - RULE-SET,Google,AI,no-resolve
+  - RULE-SET,Emby,Emby,no-resolve
   - RULE-SET,Telegram,Final,no-resolve
   - RULE-SET,AppleCN,DIRECT,no-resolve
   - RULE-SET,Proxy,Final,no-resolve
