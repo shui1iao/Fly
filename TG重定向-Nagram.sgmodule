@@ -1,0 +1,16 @@
+#!name=TG重定向 - Nagram
+#!icon=https://telegram.org/img/t_logo.png
+#!desc=Telegram 链接跳转至 Nagram，请勿与 Swiftgram 重定向模块同时启用。
+
+[URL Rewrite]
+^https://t\.me/(?:\+|joinchat/)([A-Za-z0-9_-]+)/?(?:\?.*)?$ na://join?invite=$1 302
+^https://t\.me/(addstickers|addemoji)/([A-Za-z0-9_]+)/?(?:\?.*)?$ na://$1?set=$2 302
+^https://t\.me/(proxy|socks)/?\?(.+)$ na://$1?$2 302
+^https://t\.me/c/([0-9]+)/([0-9]+)/?(?:\?.*)?$ na://privatepost?channel=$1&post=$2 302
+^https://t\.me/(?:s/)?([A-Za-z0-9_]+)/([0-9]+)/?\?(.+)$ na://resolve?domain=$1&post=$2&$3 302
+^https://t\.me/(?:s/)?([A-Za-z0-9_]+)/([0-9]+)/?$ na://resolve?domain=$1&post=$2 302
+^https://t\.me/(?:s/)?([A-Za-z0-9_]+)/?\?(.+)$ na://resolve?domain=$1&$2 302
+^https://t\.me/(?:s/)?([A-Za-z0-9_]+)/?$ na://resolve?domain=$1 302
+
+[MITM]
+hostname = %APPEND% t.me
