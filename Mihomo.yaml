@@ -159,5 +159,5 @@ rules:
   - RULE-SET,Proxy,Final,no-resolve
   - RULE-SET,China,DIRECT,no-resolve
   - RULE-SET,LAN,DIRECT,no-resolve
-  - GEOIP,CN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
   - MATCH,Final
